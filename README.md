@@ -2,11 +2,11 @@
 
 ## Folder Structure
 
-analytics: analyze data (ETL, Data Preprocessing, etc)
-data: source data (raw, processed, models)
-engineering: pipeline data
-research: experiments and training step
-src: api and main.py
+- **analytics**: analyze data (ETL, Data Preprocessing, etc)
+- **data**: source data (raw, processed, models)
+- **engineering**: pipeline data
+- **research**: experiments and training step
+- **src**: api and main.py
 
 ## Requierment.txt
 
