@@ -2,7 +2,12 @@
 
 ## Folder Structure
 
-graph LR
-    A[Engineer: Raw Data] --> B[Analyst: Clean Data]
-    B --> C[Scientist: Trained Model]
-    C --> D[ML Engine: API/Prediction]
+analytics: analyze data (ETL, Data Preprocessing, etc)
+data: source data (raw, processed, models)
+engineering: pipeline data
+research: experiments and training step
+src: api and main.py
+
+## Requierment.txt
+
+run `pip install -r requirements/txt` for library
